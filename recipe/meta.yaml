@@ -1,5 +1,5 @@
 {% set name = "titiler" %}
-{% set version = "2.2.1" %}
+{% set version = "2.5.0" %}
 {% set python_min = "3.11" %}
 
 
@@ -8,20 +8,20 @@ package:
   version: {{ version }}
 
 source:
-  - url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}-core/{{ name }}_core-{{ version }}.tar.gz
-    sha256: 61bd6fe35e766795ec9acc2ad58351426802e8ee6d06925724d3084fc20a53ed
+  - url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}-core/{{ name }}_core-{{ version }}.tar.gz
+    sha256: b90a038e5ea3a14b2966dc465bb7ef11dd49d24b35627b826ff8e1337a30647b
     folder: titiler_core
-  - url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}-xarray/{{ name }}_xarray-{{ version }}.tar.gz
-    sha256: f7d11a38bcc3cbe68377c93d2e28768838f6a03e7abd3ce772e45b75d6d94315
+  - url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}-xarray/{{ name }}_xarray-{{ version }}.tar.gz
+    sha256: 5f860b509eb5710fc5b62390d8448a861c897cf213e20c16bc27a7fb3c188767
     folder: titiler_xarray
-  - url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}-extensions/{{ name }}_extensions-{{ version }}.tar.gz
-    sha256: cb2e7f100299625e73b97e00d5da54914bcda56c897c1d70df46e222db38512e
+  - url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}-extensions/{{ name }}_extensions-{{ version }}.tar.gz
+    sha256: cee969b6482ff40392adc329567b3407e2e670dee32e6ea6094029096b150335
     folder: titiler_extensions
-  - url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}-mosaic/{{ name }}_mosaic-{{ version }}.tar.gz
-    sha256: fccf7f502585b8584dd900e4db92f46be8594aea8cc47cfa56309b0c919eb3ec
+  - url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}-mosaic/{{ name }}_mosaic-{{ version }}.tar.gz
+    sha256: f190e913f04ec97e19ad2964d484c0c6f0b7e6616e879177864493d3370917c7
     folder: titiler_mosaic
-  - url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}-application/{{ name }}_application-{{ version }}.tar.gz
-    sha256: 13425c9a472bbf7b017b6739a86f07d1c680e0a178b7f75be5d8044ec3105878
+  - url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}-application/{{ name }}_application-{{ version }}.tar.gz
+    sha256: f23d9fa69ebc8083ab8891a8287bd7953f683e781037665e647a7e2aba2050aa
     folder: titiler_application
 
 build:
